@@ -47,8 +47,8 @@ export function BrandLogo({ compact = false }: { compact?: boolean }) {
             {SITE_CONFIG.brandSub}
           </span>
           {!compact && (
-            <span className="hidden md:inline-block text-[10px] tracking-[0.14em] text-zinc-500 uppercase">
-              • {SITE_CONFIG.established}
+            <span className="hidden sm:inline-block rounded bg-amber-400 px-1.5 py-0.5 text-[10px] font-extrabold tracking-[0.12em] text-[#0a0b0e] uppercase shadow-sm">
+              {SITE_CONFIG.established}
             </span>
           )}
         </div>
