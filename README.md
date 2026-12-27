@@ -1,36 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sri Rajyalakshmi Automobiles
 
-## Getting Started
+Precision Engine Machine Shop & Rebuild Specialists — Autonagar, Vijayawada (`16°30'09.4"N 80°40'27.4"E`).
 
-First, run the development server:
+- **Mobile / WhatsApp:** `+91 93921 21391`
+- **Services:** Engine Reboring, Crank Shaft Grinding, Crank Polish, Magnetic Particle Crack Checking, MIG/TIG Welding & Fabrication, Cylinder Head Overhaul
+- **Backend:** Supabase PostgreSQL (`supabase/schema.sql`)
+- **Developed by:** Thirumani IT Solutions
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Deployment
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **GitHub Pages:** Root [`index.html`](./index.html) and [`favicon.svg`](./favicon.svg) work directly on GitHub Pages with live Supabase integration.
+- **Next.js Local Development:**
+  ```powershell
+  npm install
+  npm run dev
+  ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Supabase Database Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open **Supabase Dashboard → SQL Editor**, paste the contents of `supabase/schema.sql`, and click **Run** to create the `services`, `bookings`, `workshop_gallery`, and `contact_messages` tables with Row Level Security (RLS).
