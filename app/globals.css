@@ -1,26 +1,62 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0a0b0e;
+  --surface: #12141a;
+  --surface-elevated: #171a22;
+  --border: #252932;
+  --foreground: #f4f5f7;
+  --muted: #9ca3af;
+  --accent: #f97316;
+  --accent-strong: #ff6b00;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.industrial-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.orange-glow-btn {
+  background: linear-gradient(135deg, #ff7a18 0%, #ea580c 100%);
+  box-shadow: 0 8px 24px -6px rgba(249, 115, 22, 0.45);
+}
+
+.orange-glow-btn:hover {
+  background: linear-gradient(135deg, #ff8c2b 0%, #f97316 100%);
+  box-shadow: 0 10px 28px -4px rgba(249, 115, 22, 0.6);
+}
+
+/* Native date input calendar icon visibility in dark mode */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.75) sepia(0.2) saturate(2) hue-rotate(340deg);
+  cursor: pointer;
 }
